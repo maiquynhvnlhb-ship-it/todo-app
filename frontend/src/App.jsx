@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { api } from "./api";
 import Filters from "./components/Filters";
+import Stats from "./components/Stats";
 import TodoForm from "./components/TodoForm";
 import TodoBoard from "./components/TodoBoard";
 
@@ -73,6 +74,7 @@ export default function App() {
 
         <section className="task-page">
           <div className="page-heading"><h1>My Tasks</h1><button className="primary-button" onClick={() => setModal({})}>＋ &nbsp; Create New Task <span>⌄</span></button></div>
+          <Stats stats={stats} />
           <Filters value={filters} onChange={setFilters} />
           {error && <div className="error">{error}</div>}
           {loading ? <p className="muted loading">Đang tải dữ liệu...</p> : (
