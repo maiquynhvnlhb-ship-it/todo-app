@@ -1,10 +1,3 @@
-# Todo App (MERN)
-
-React (Vite) + Node.js/Express + MongoDB Atlas.
-
-- GitHub: (điền link)
-- Backend (Render): (điền link)
-- Frontend (Vercel): (điền link)
 
 ## Cấu trúc
 
